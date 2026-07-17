@@ -9,5 +9,5 @@
   ;; プロジェクトルートの自動認識等、基本的にはデフォルト設定で十分に動作します
   (setq project-vc-extra-root-markers '(".git" ".project" "package.json" "pom.xml")))
 
-(provide 'project)
-;;; project.el ends here
+(provide 'my-project)
+;;; my-project.el ends here

@@ -25,5 +25,5 @@
   :ensure t
   :after (treemacs magit))
 
-(provide 'treemacs)
-;;; treemacs.el ends here
+(provide 'my-treemacs)
+;;; my-treemacs.el ends here
