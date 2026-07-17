@@ -8,7 +8,7 @@
 (require 'bootstrap)
 (require 'ui)
 (require 'completion)
-;; (require 'project)
+(require 'project)
 ;; (require 'treemacs)
 ;; (require 'git)
 ;; (require 'terminal)
