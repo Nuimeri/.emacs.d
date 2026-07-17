@@ -13,7 +13,7 @@
 (require 'git)
 (require 'terminal)
 (require 'lsp)
-;; (require 'languages)
+(require 'languages)
 ;; (require 'markdown)
 ;; (require 'editing)
 ;; (require 'workspace)
