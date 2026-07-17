@@ -11,7 +11,7 @@
 (require 'project)
 (require 'treemacs)
 (require 'git)
-;; (require 'terminal)
+(require 'terminal)
 ;; (require 'lsp)
 ;; (require 'languages)
 ;; (require 'markdown)
