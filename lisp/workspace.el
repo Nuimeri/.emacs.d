@@ -19,18 +19,21 @@
     ;; 1. 開いているウィンドウを一つにする
     (delete-other-windows)
     
-    ;; 2. Treemacsを開く
-    (treemacs)
-    
-    ;; 3. エディタ部分を上下に分割 (下30%をShell用)
+    ;; 2. まずメインのエディタ部分を上下に分割 (下30%をShell用)
     (split-window-below (floor (* (window-total-height) 0.7)))
     
-    ;; 4. 下のウィンドウに移ってeat起動
+    ;; 3. 下のウィンドウに移ってeat起動
     (other-window 1)
     (eat)
     
-    ;; 5. エディタに戻る
-    (other-window -1)))
+    ;; 4. エディタに戻る
+    (other-window -1)
+    
+    ;; 5. 最後にTreemacsを開く (左側に配置され、フォーカスが移る)
+    (treemacs)
+    
+    ;; 6. フォーカスをエディタに戻す
+    (other-window 1)))
 
 ;; Emacs起動時フック
 (add-hook 'emacs-startup-hook
