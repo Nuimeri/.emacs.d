@@ -10,7 +10,7 @@
 (require 'completion)
 (require 'project)
 (require 'treemacs)
-;; (require 'git)
+(require 'git)
 ;; (require 'terminal)
 ;; (require 'lsp)
 ;; (require 'languages)
