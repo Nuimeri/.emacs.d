@@ -15,7 +15,7 @@
 (require 'lsp)
 (require 'languages)
 (require 'markdown)
-;; (require 'editing)
+(require 'editing)
 ;; (require 'workspace)
 ;; (require 'keybinds)
 
