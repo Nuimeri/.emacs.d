@@ -12,7 +12,7 @@
 (require 'treemacs)
 (require 'git)
 (require 'terminal)
-;; (require 'lsp)
+(require 'lsp)
 ;; (require 'languages)
 ;; (require 'markdown)
 ;; (require 'editing)
