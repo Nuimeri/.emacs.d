@@ -16,7 +16,7 @@
 (require 'languages)
 (require 'markdown)
 (require 'editing)
-;; (require 'workspace)
+(require 'workspace)
 ;; (require 'keybinds)
 
 ;;; init.el ends here
