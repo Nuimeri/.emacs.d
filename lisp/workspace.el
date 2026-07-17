@@ -22,9 +22,9 @@
     ;; 2. まずメインのエディタ部分を上下に分割 (下30%をShell用)
     (split-window-below (floor (* (window-total-height) 0.7)))
     
-    ;; 3. 下のウィンドウに移ってeat起動
+    ;; 3. 下のウィンドウに移ってshell起動 (eatはWindowsネイティブでPTYエラーになるためshellを利用)
     (other-window 1)
-    (eat)
+    (shell)
     
     ;; 4. エディタに戻る
     (other-window -1)
