@@ -9,7 +9,7 @@
 (require 'ui)
 (require 'completion)
 (require 'project)
-;; (require 'treemacs)
+(require 'treemacs)
 ;; (require 'git)
 ;; (require 'terminal)
 ;; (require 'lsp)
