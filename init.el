@@ -14,7 +14,7 @@
 (require 'terminal)
 (require 'lsp)
 (require 'languages)
-;; (require 'markdown)
+(require 'markdown)
 ;; (require 'editing)
 ;; (require 'workspace)
 ;; (require 'keybinds)
