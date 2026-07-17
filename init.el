@@ -7,7 +7,7 @@
 ;; 各設定モジュールの読み込み
 (require 'bootstrap)
 (require 'ui)
-;; (require 'completion)
+(require 'completion)
 ;; (require 'project)
 ;; (require 'treemacs)
 ;; (require 'git)
