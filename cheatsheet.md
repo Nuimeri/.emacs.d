@@ -11,7 +11,7 @@
 | `C-c a` | 全選択 | mark-whole-buffer |
 | `C-/` | コメントアウトの切替 | comment-line |
 | `M-up` / `M-down` | 行の上下移動 | drag-stuff |
-| `C-S-f` | ワークスペース（プロジェクト）内全体検索 | consult-ripgrep (※要ripgrep) |
+| `C-S-f` | ワークスペース（プロジェクト）内全体検索 | consult-ripgrep (※要riPgrep) |
 | `M-y` | クリップボード履歴一覧 | consult-yank-pop |
 
 ## 🚀 拡張機能・ファイル操作
