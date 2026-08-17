@@ -7,6 +7,8 @@
 (desktop-save-mode 1)
 (winner-mode 1)
 (recentf-mode 1)
+(setq recentf-max-saved-items 100)
+(add-hook 'kill-emacs-hook #'recentf-save-list)
 (savehist-mode 1)
 (save-place-mode 1)
 
@@ -19,17 +21,11 @@
     ;; 1. 開いているウィンドウを一つにする
     (delete-other-windows)
     
-    ;; 2. まずメインのエディタ部分を上下に分割 (下30%をShell用)
-    (split-window-below (floor (* (window-total-height) 0.7)))
+    ;; コマンドラインからファイル指定が無く、*scratch*が開いている場合はチートシートを表示
+    (when (string= (buffer-name) "*scratch*")
+      (find-file (expand-file-name "cheatsheet.md" user-emacs-directory)))
     
-    ;; 3. 下のウィンドウに移ってshell起動 (eatはWindowsネイティブでPTYエラーになるためshellを利用)
-    (other-window 1)
-    (shell)
-    
-    ;; 4. エディタに戻る
-    (other-window -1)
-    
-    ;; 5. 最後にTreemacsを開く (左側に配置され、フォーカスが移る)
+    ;; 2. 最後にTreemacsを開く (左側に配置され、フォーカスが移る)
     (treemacs)
     
     ;; 6. フォーカスをエディタに戻す

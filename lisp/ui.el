@@ -34,5 +34,8 @@
   :config
   (solaire-global-mode +1))
 
+;; ピクセル単位の滑らかなスクロール (Emacs 29+)
+(pixel-scroll-precision-mode 1)
+
 (provide 'ui)
 ;;; ui.el ends here
