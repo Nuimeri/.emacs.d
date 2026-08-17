@@ -2,6 +2,9 @@
 
 (set-language-environment "UTF-8")
 (prefer-coding-system 'utf-8)
+(when (eq system-type 'windows-nt)
+  (setq locale-coding-system 'cp932)
+  (setq file-name-coding-system 'cp932))
 
 ;; lispディレクトリをload-pathに追加
 (add-to-list 'load-path
