@@ -21,5 +21,16 @@
   :bind (("C-z" . undo-fu-only-undo)
          ("C-S-z" . undo-fu-only-redo)))
 
+
+;; WindowsのC-c (コピー), C-v (ペースト), C-x (カット)を有効化
+(cua-mode t)
+
+;; M-up / M-down で行を上下に入れ替え
+(use-package drag-stuff
+  :ensure t
+  :config
+  (drag-stuff-global-mode 1)
+  (drag-stuff-define-keys))
+
 (provide 'editing)
 ;;; editing.el ends here

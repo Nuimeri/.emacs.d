@@ -33,7 +33,7 @@
 (use-package embark
   :ensure t
   :bind
-  (("C-." . embark-act)
+  (("C-<return>" . embark-act)
    ("C-h B" . embark-bindings)))
 
 (use-package embark-consult
