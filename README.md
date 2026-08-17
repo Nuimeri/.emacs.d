@@ -37,3 +37,11 @@ git clone https://github.com/Nuimeri/.emacs.d.git $env:APPDATA\.emacs.d
 
 ### その他の便利スクリプト
 リポジトリ直下にある `OpenWithEmacs.bat` は、「エクスプローラーから送る（SendTo）」メニューに登録して、ファイルをEmacsクライアントで素早く開くためのバッチファイルです。お好みに合わせてショートカットを作成し、利用してください。
+
+### Windows エクスプローラーの「既定のアプリ」設定
+Windowsのエクスプローラーから `md` や `txt` などのファイルをダブルクリックで（`emacsclientw.exe` 経由で）開きたい場合、以下の設定を推奨します。
+
+1. Windowsのシステム環境変数で、**変数名**: `ALTERNATE_EDITOR`、**変数値**: `runemacs.exe` を設定します。
+2. Windowsの「既定のアプリ」設定で、対象の拡張子を `emacsclientw.exe` に紐づけます。
+
+これにより、Emacsがまだ起動していない状態でダブルクリックしても、自動で新しいEmacsが立ち上がり、ファイルが開かれるようになります。（日本語パスも正しく処理されます）
