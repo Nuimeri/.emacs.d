@@ -5,7 +5,7 @@ auto-save-list/
 
 # State and temporary files
 .cache/
-#*#
+\#*\#
 .emacs.desktop
 .emacs.desktop.lock
 eshell/
