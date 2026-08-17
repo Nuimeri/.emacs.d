@@ -2,3 +2,15 @@ elpa/
 auto-save-list/
 *~
 *.elc
+
+# State and temporary files
+.cache/
+#*#
+.emacs.desktop
+.emacs.desktop.lock
+eshell/
+history
+places
+projects
+recentf
+server/
